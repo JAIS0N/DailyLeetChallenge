@@ -616,4 +616,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0877-stone-game) |
+## Database
+|  |
+| ------- |
+| [1251-average-selling-price](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1251-average-selling-price) |
 <!---LeetCode Topics End-->
