@@ -1,13 +1,31 @@
 class Solution:
     def subArrayRanges(self, nums: list[int]) -> int:
         n = len(nums)
-        total = 0
-        for i in range(n):
-            cur_min = cur_max = nums[i]
-            for j in range(i, n):
-                if nums[j] < cur_min:
-                    cur_min = nums[j]
-                elif nums[j] > cur_max:
-                    cur_max = nums[j]
-                total += cur_max - cur_min
-        return total
+
+        def sum_subarray_mins() -> int:
+            stack: list[int] = []
+            total = 0
+            for i in range(n + 1):
+                cur = nums[i] if i < n else float("-inf")
+                while stack and nums[stack[-1]] > cur:
+                    mid = stack.pop()
+                    left = mid - stack[-1] if stack else mid + 1
+                    right = i - mid
+                    total += nums[mid] * left * right
+                stack.append(i)
+            return total
+
+        def sum_subarray_maxs() -> int:
+            stack: list[int] = []
+            total = 0
+            for i in range(n + 1):
+                cur = nums[i] if i < n else float("inf")
+                while stack and nums[stack[-1]] < cur:
+                    mid = stack.pop()
+                    left = mid - stack[-1] if stack else mid + 1
+                    right = i - mid
+                    total += nums[mid] * left * right
+                stack.append(i)
+            return total
+
+        return sum_subarray_maxs() - sum_subarray_mins()
