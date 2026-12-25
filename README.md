@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0547-number-of-provinces](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0301-remove-invalid-parentheses) |
 | [0417-pacific-atlantic-water-flow](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0417-pacific-atlantic-water-flow) |
 | [0547-number-of-provinces](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1345-jump-game-iv](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1345-jump-game-iv) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0877-stone-game) |
@@ -532,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0672-bulb-switcher-ii) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/3513-number-of-unique-xor-triplets-i) |
