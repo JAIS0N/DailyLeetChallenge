@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2262-total-appeal-of-a-string) |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 | [2301-match-substring-after-replacement](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2301-match-substring-after-replacement) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0657-robot-return-to-origin](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0657-robot-return-to-origin) |
 | [1260-shift-2d-grid](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2295-replace-elements-in-an-array) |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0061-rotate-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 ## Two Pointers
 |  |
 | ------- |
@@ -469,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0295-find-median-from-data-stream) |
 | [0981-time-based-key-value-store](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1357-apply-discount-every-n-orders) |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 ## Data Stream
 |  |
 | ------- |
@@ -567,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting Sort
 |  |
@@ -668,4 +673,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0319-bulb-switcher) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [2296-design-a-text-editor](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/2296-design-a-text-editor) |
 <!---LeetCode Topics End-->
