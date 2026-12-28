@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0079-word-search) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0152-maximum-product-subarray) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/0055-jump-game) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/JAIS0N/DailyLeetChallenge/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
